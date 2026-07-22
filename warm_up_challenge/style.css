@@ -1,18 +1,46 @@
 /* Figure out 5 or more DIFFERENT ways to fill in the blank 
    to produce the desired output */
 
-_________ {
+h1, img {
+    font-family: Helvetica;
+    font-size: 300%;
+  color: #ffd63e;
+    text-align: center;
+}
+
+
+/* Record your solutions here:
+   #1 - .chuuuuu{
+    font-family: Helvetica;
+    font-size: 300%;
+    color: #ffd63e;
+    text-align: center;
+}
+   #2 - #unique{
     font-family: Helvetica;
     font-size: 300%;
     color: #ffd63e;
     text-align: center;
 }
 
-/* Record your solutions here:
-   #1 -
-   #2 - 
-   #3 - 
-   #4 -
+   #3 - div {
+    font-family: Helvetica;
+    font-size: 300%;
+    color: #ffd63e;
+    text-align: center;
+}
+   #4 - body {
+    font-family: Helvetica;
+    font-size: 300%;
+    color: #ffd63e;
+    text-align: center;
+}
    #5 -
+   h1, img {
+    font-family: Helvetica;
+    font-size: 300%;
+  color: #ffd63e;
+    text-align: center;
+}
 
    e.g. - .pika               */
